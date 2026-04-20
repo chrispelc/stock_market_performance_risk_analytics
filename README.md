@@ -74,7 +74,7 @@ The dashboard focuses on:
 
 ## Dashboard Preview
 
-![Dashboard Preview](Stock_Market_Risk_Dashboard_Preview.png)
+![Dashboard Preview](Dashboard/Stock_Market_Risk_Dashboard_Preview.png)
 
 ---
 
