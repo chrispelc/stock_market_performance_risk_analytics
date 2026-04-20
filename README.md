@@ -84,3 +84,7 @@ The dashboard focuses on:
 - NVIDIA generated the strongest average trading activity.
 - Tesla showed elevated price volatility.
 - Technology sector outperformed in price growth metrics.
+
+## Author
+
+Portfolio project created for job applications by Pelc, Krzysztof.
