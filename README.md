@@ -88,3 +88,12 @@ The dashboard focuses on:
 ## Author
 
 Portfolio project created for job applications by Pelc, Krzysztof.
+
+## Repository Structure
+
+```text
+dashboard/
+sql/
+python/
+README.md
+requirements.txt
