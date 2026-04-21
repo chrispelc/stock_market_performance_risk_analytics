@@ -1,6 +1,10 @@
+
+---
+
+```markdown
 # Stock Market Performance & Risk Analytics Dashboard
 
-End-to-end financial analytics project built with Python, PostgreSQL, SQL and Power BI.
+End-to-end financial analytics project built with Python, PostgreSQL, SQL, and Power BI.
 
 ## Project Overview
 
@@ -28,14 +32,14 @@ The dashboard focuses on:
 
 ---
 
-## Data Pipeline
+## Project Workflow
 
 1. Download historical stock data using Python and yfinance  
 2. Clean and transform data using Pandas  
-3. Export structured dataset to CSV  
-4. Load data into PostgreSQL tables  
-5. Run SQL analytics queries and aggregations  
-6. Build interactive dashboard in Power BI
+3. Load structured data into PostgreSQL  
+4. Run SQL analytics queries and aggregations  
+5. Build interactive dashboard in Power BI  
+6. Deliver business insights
 
 ---
 
@@ -49,45 +53,46 @@ The dashboard focuses on:
 
 ---
 
-## Dashboard Features
-
-### KPI Cards
-
-- Minimum Closing Price
-- Average Daily Volume
-- Maximum Closing Price
-- Total Trading Volume
-
-### Visualizations
-
-- Stock Price Trend by Company
-- Average Trading Volume by Company
-- Highest Closing Price by Company
-
-### Filters
-
-- Sector slicer
-- Date range slicer
-- Quick time buttons (1M / 3M / 6M / YTD / ALL)
-
----
-
 ## Dashboard Preview
 
 ![Dashboard Preview](Dashboard/Stock_Market_Risk_Dashboard_Preview.png)
 
 ---
 
+## Key KPIs
+
+- Minimum Closing Price
+- Average Daily Volume
+- Maximum Closing Price
+- Total Trading Volume
+
+---
+
+## Dashboard Features
+
+- Stock Price Trend by Company
+- Average Trading Volume by Company
+- Highest Closing Price by Company
+- Sector slicer
+- Date range slicer
+- Quick time filters (1M / 3M / 6M / YTD / ALL)
+
+---
+
 ## Key Insights
 
-- Microsoft reached the highest closing price in the selected period.
-- NVIDIA generated the strongest average trading activity.
-- Tesla showed elevated price volatility.
-- Technology sector outperformed in price growth metrics.
+- Microsoft reached the highest closing price in the selected period
+- NVIDIA generated the strongest average trading activity
+- Tesla showed elevated price volatility
+- Technology sector outperformed in price growth metrics
+
+---
 
 ## Author
 
 Portfolio project created for job applications by Pelc, Krzysztof.
+
+---
 
 ## Repository Structure
 
