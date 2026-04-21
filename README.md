@@ -1,7 +1,3 @@
-
----
-
-```markdown
 # Stock Market Performance & Risk Analytics Dashboard
 
 End-to-end financial analytics project built with Python, PostgreSQL, SQL, and Power BI.
